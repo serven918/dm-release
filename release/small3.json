@@ -1,0 +1,17 @@
+{
+  "dm": {
+    "version": "1.51.59",
+    "electron": "39.8.10",
+    "file": "DM-app-1.51.59-bate.asar",
+    "size": 1766619,
+    "sha256": "e804ef0352a73dd091e5f99578e58142b31a0b8ebb5331330085314a6e2a42bd",
+    "ext": "cda73e5555e2b2f8085ade18209b627ba75302b97d818efe79c876031eed370b"
+  },
+  "player": {
+    "version": "1.50.52",
+    "electron": "39.8.10",
+    "file": "DM-player-app-1.50.52-bate.asar",
+    "size": 2244977,
+    "sha256": "cd44916263a3629ee70cad3ecd3c5a0fbb8d2727cb5d7fdeeb299593d63d3338"
+  }
+}
